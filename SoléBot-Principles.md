@@ -12,4 +12,4 @@ This is not an original idea. The robotic heavy metal covers band Compressorhead
 
 Now, I mention a robotic bass in that previous paragraph. Yes, I have plans to create one of those, too, but am focussing on the drums first. The concepts at play in the drumming robot are adaptable to bass, guitar, keys, even wind and brass. While most of these are beyond the scope of this project, they'd be more than doable by anybody who begins learning how to with this project. What we learn making a robotic drum kit will teach us how to make any instrument a part of a robotic band.
 
-Meanwhile, if you've not seen them before, check out [![Compressorhead's cover of "Ace Of Spades" by Motörhead](https://img.youtube.com/vi/3RBSkq-_St8.jpg)](https://www.youtube.com/watch?v=3RBSkq-_St8).
+Meanwhile, if you've not seen them before, check out [![Compressorhead's cover of "Ace Of Spades" by Motörhead](https://img.youtube.com/vi/3RBSkq-_St8/0.jpg)](https://youtu.be/3RBSkq-_St8)
