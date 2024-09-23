@@ -22,6 +22,10 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 (---)
 
+### Percussion Instruments
+
+(---)
+
 ### Brackets
 
 (---)
@@ -45,6 +49,10 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 (---)
 
 ### Wiring
+
+(---)
+
+### Electronics Tools
 
 (---)
 
