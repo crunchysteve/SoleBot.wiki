@@ -15,3 +15,15 @@ Now, I mention a robotic bass in that previous paragraph. Yes, I have plans to c
 Meanwhile, if you've not seen them before, check out Compressorhead's cover of "Ace Of Spades" by Motörhead...
 
 [![Compressorhead's cover of "Ace Of Spades" by Motörhead](https://img.youtube.com/vi/3RBSkq-_St8/0.jpg)](https://youtu.be/3RBSkq-_St8)
+
+## Mechanical
+
+(---)
+
+## Electronics
+
+(---)
+
+## Firmware (code)
+
+(---)
