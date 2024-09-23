@@ -68,7 +68,7 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 (---)
 
-### [testTool.ino](https://github.com/crunchysteve/SoleBot/code/testTool/testTool.ino)
+### [testTool.ino](https://github.com/crunchysteve/SoleBot/blob/main/code/testTool/testTool.ino)
 
 The testTool.ino project is a simple, repetitive loop that, when uploaded to an Arduino Uno or Nano board will play a simple drumbeat over and over again when connected to an array of solenoid drivers and solenoids. Lines 34 to 44 define the arduino pins that will be used to strike each particular drum or cymbal, or lift which hi-hat clutch to open or close the hi-hats. Lines 51 to 62 establish a multidimensional array containing a simple pattern to play. The main loop of the program counts through each step of the array, pulsing each piece of percussion according to the velocity set for that step and instrument...
 
