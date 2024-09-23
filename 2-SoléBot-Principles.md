@@ -16,7 +16,7 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 [![Compressorhead's cover of "Ace Of Spades" by Motörhead](https://img.youtube.com/vi/3RBSkq-_St8/0.jpg)](https://youtu.be/3RBSkq-_St8)
 
-## Mechanical
+## Mechanical Basics
 
 ### Motors
 
@@ -38,7 +38,7 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 (---)
 
-## Electronics
+## Electronics Basics
 
 ### Microcontrollers
 
@@ -56,7 +56,7 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 (---)
 
-## Firmware (code)
+## Firmware (code) Basics
 
 ### Arduino IDE
 
