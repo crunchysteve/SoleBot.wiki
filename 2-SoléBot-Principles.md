@@ -58,15 +58,13 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 ## Firmware (code)
 
-### MIDI
-
-(---)
-
-### 
-
 ### Arduino IDE
 
-(---)
+Arduino IDE is the firmware development tool we'll use for this project. It allows us to write C/C++ code, manage "standard libraries" to add hardware specific functions to our code and to upload code to many different Arduino and 3rd party microcontrollers.
+
+### MIDI
+
+MIDI stands for Musical Instrument Digital Interface and has been around as an international standard for all instrument manufacturers since the late 70s. We'll be using the USBMIDI.h Arduino library, which automatically includes SerialMIDI.h, allowing us to drive our robotic drums from an old skool drum machine or a modern DAW such as Ableton Live, Logic Pro X, ProTools and many others besides, both software or standalone hardware.
 
 ### [testTool.ino](https://github.com/crunchysteve/SoleBot/blob/main/code/testTool/testTool.ino)
 
