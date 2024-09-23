@@ -18,12 +18,44 @@ Meanwhile, if you've not seen them before, check out Compressorhead's cover of "
 
 ## Mechanical
 
+### Motors
+
+(---)
+
+### Brackets
+
+(---)
+
+### Other Hardware
+
+(---)
+
+### Tools
+
 (---)
 
 ## Electronics
 
+### Microcontrollers
+
+(---)
+
+### Power Drivers (MOSFETs)
+
+(---)
+
+### Wiring
+
 (---)
 
 ## Firmware (code)
+
+### MIDI
+
+(---)
+
+### 
+
+### Arduino IDE
 
 (---)
