@@ -26,27 +26,19 @@ Kicking a solenoid with twice it's rated voltage (hence, twice the current and 4
 
 The Solenoids used are the JF-0826B, 12V, 2A stall current, 20N devices for drums and percussion, and the JF-1250B, 12v, 360mA, 60N devices for lifting the twin clutches of the hi-hats
 
-(---)
-
 ### Percussion Instruments
 
 At present, this project is configured for a simple, four piece kit, with a single beater per instrument. By using a larger microcontroller, like a Mega2560, larger, more complex kits can be accomodated. One goal is to develop a "two hands, two feet" mode - where there are 2 beaters on the snare and 2 on the hi-hat such that if the left hi-hat beater coincides with the left snare beater, the hi-hat gets priority and the same would also work for the right hand beaters. Where a tom coincides with a snare, the snare would get priority. 
 
 These priorities could be switched to different instruments by using MIDI control codes, or the priorities can also be coded into a drum machine's patterns. Those using Apple's Logic Pro DAW as their MIDI source have access to "Drummer Tracks", which are algorithms that play like humans, and have this prioritisation intelligently built-in.
 
-(---)
-
 ### Brackets
 
 Lots of brackets. You're going to be smelling a warm drill press motor, if building metal mounting hardware, or a 3D printer will be running hot for at least a week.
 
-(---)
-
 ### Other Hardware
 
 Nuts, bolts and screws, you're gunna need buckets of 'em. The OpenSCAD CAD files have metric dimensions. All the usual tools and hardware you'll usually need to maintain and tune a drum kit, too
-
-(---)
 
 ## Electronics Basics
 
@@ -54,27 +46,19 @@ Nuts, bolts and screws, you're gunna need buckets of 'em. The OpenSCAD CAD files
 
 Presently, the code (see below) should work on Uno, Nano, Mega and most other Arduini, clones and most other Arduino IDE compatible micros.
 
-(---)
-
 ### Power Drivers (MOSFETs)
 
 The printed circuit board is designed for use with stand alone AOD4184 MOSFET switch modules. These have two 4184 MOSFETs on them and should be robust enough for even quite industrial sized, drum busting solenoids. They're good for up to 40v, so you could even kick 12v solenoids with 36v, provided you limit your maximum duty cycle to 30%. (ie: at your fastest tempo, the maximum pulse width of your maximum analogWrite() (255, or MIDI velocity x2) or a digitalWrite() is no more than 1/3 of the time between notes. You can find these modules on eBay and some electronics specialty suppliers for between $3 and $15 each. Buy the $3 ones, seriously.
 
-(---)
-
 ### Wiring
 
 You'll need lots of wire, in lots of different colours! The MOSFET switches have terminal blocks for their power control side and can be fitted with headers for the control input, but running the switched power to the solenoids on the drums will need 12 different coloured wires, one colour for each drum or percussion and one for ground. If you can make instrument cables for your guitars or keyboards, you'll already know enough soldering to make this. You may want to use spiral wrap to build a wiring loom from the controller housing to the drums and you'll probably want a 2 wire screw terminal block at each solenoid.
-
-(---)
 
 ### Tools
 
 Screwdrivers, flat and phillips, a soldering tool, some basic workshop tools to drill a (large) diecast or plastic housing, as well as for making metal brackets. If you have a reliable 3D printer, that should make brackets an easy build, allowing you to work on the electronics while the printer makes the hardware for you.
 
 Definitely a digital multimeter, possibly an oscilloscope or a logic analyser, possibly both.
-
-(---)
 
 ## Firmware (code) Basics
 
