@@ -38,7 +38,13 @@ Lots of brackets. You're going to be smelling a warm drill press motor, if build
 
 ### Other Hardware
 
-Nuts, bolts and screws, you're gunna need buckets of 'em. The OpenSCAD CAD files have metric dimensions. All the usual tools and hardware you'll usually need to maintain and tune a drum kit, too
+The OpenSCAD CAD files have metric dimensions. 
+
+Nuts, bolts and screws, you're gunna need buckets of 'em. As well as conventional hardware and fastenings, the dual clutch hi-hat will need 2 M10 externally threaded hollow tubes to allow the lifting mech for each hat to be adjustable. This is a moderately standard lamp fitting and isn't too hard to find if you know what you're looking for. Find a lighting store that sells it and ask if they have it in 250mm length. This is the top end of sizing, so you might want to try electricians' suppliers, too. This image might help you.
+
+![250mm length of threaded lamp adapter tube.](https://github.com/user-attachments/assets/29db65fc-4f6a-4ed6-9e6a-603994bca752)
+
+You'll also need all the usual tools and hardware you'll usually need to maintain and tune a drum kit, too. These were probably supplied with your kit. You kept them, right?
 
 ## Electronics Basics
 
